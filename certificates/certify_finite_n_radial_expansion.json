@@ -1,0 +1,17 @@
+{
+  "scope": "directed-decimal certificate for exact finite-n Curie-Weiss shell sums",
+  "n": 500,
+  "event": "S^2>n",
+  "input_beta": "[0.8500000000000000, 0.8500000000000000]",
+  "ridge": "1.5",
+  "output_beta_bracket": "[0.85388030,0.85388040]",
+  "root_residual_at_lower": "[-5.549881102E-9, -5.549881101E-9]",
+  "root_residual_at_upper": "[2.639680249E-9, 2.639680250E-9]",
+  "accepted_mean_X": "[0.015911196258664038, 0.015911196258664039]",
+  "accepted_variance_X": "[0.000331618053046774, 0.000331618053046775]",
+  "output_variance_X_on_root_bracket": "[0.000304074217452579, 0.000304307451415155]",
+  "radial_jacobian": "[1.009935892550030536278234, 1.010653769208736281016548]",
+  "forward_step": true,
+  "strict_radial_expansion": true,
+  "scope_limit": "one population step only; no multiround empirical learning claim"
+}

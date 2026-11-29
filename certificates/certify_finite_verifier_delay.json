@@ -1,0 +1,18 @@
+{
+  "n": 2000,
+  "precision": 60,
+  "b0": "1.1",
+  "b1": "1.2",
+  "grid_end": "2.2",
+  "grid_points": 221,
+  "grid_spacing": ".005",
+  "grid_derivative_lower": "0.115937741818428185616129347614687934575457389717951816862804",
+  "strip_derivative_lower": "0.00951674937762361141463683175782632868196461679284712592141208",
+  "rejection_upper": "2.63230838980518513394311574394623233963801846255655493561220E-7",
+  "step_upper": "0.0000553194999313392988119130322395535467465525757336965474776601",
+  "rounds": 1000,
+  "total_drift_upper": "0.0553194999313392988119130322395535467465525757336965474776601",
+  "endpoint_at_b1_upper": "8.16825706344943922647686103531670103132502032739413493293729E-103",
+  "scope": "Population exact refitting, any adaptive nonnegative penalties, uniform start; not empirical updates.",
+  "method": "60-digit directed Decimal intervals; adjacent correctly rounded exponentials; analytic log-derivative bound between grid points."
+}

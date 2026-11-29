@@ -1,0 +1,15 @@
+{
+  "scope": "directed-interval existence certificate for a finite-n stationary-ridge turning point",
+  "n": 500,
+  "event": "S^2>n",
+  "left_beta": "[0.700000000000, 0.700000000000]",
+  "left_lambda_star_derivative": "[-0.688396494285006725493982, -0.688396494285006725493981]",
+  "left_gap": "[0.00441585102685396734, 0.00441585102685396735]",
+  "left_gap_derivative": "[0.00438084842579336308, 0.00438084842579336309]",
+  "right_beta": "[0.800000000000, 0.800000000000]",
+  "right_lambda_star_derivative": "[0.345690277186618924090348, 0.345690277186618924090349]",
+  "right_gap": "[0.00498257640184104068, 0.00498257640184104069]",
+  "right_gap_derivative": "[0.00733442938929848141, 0.00733442938929848142]",
+  "conclusion": "continuity certifies at least one stationary-ridge turning point in (0.70,0.80)",
+  "scope_limit": "does not certify uniqueness, exact fold location, a schedule passage, empirical escape, or bridge preservation"
+}

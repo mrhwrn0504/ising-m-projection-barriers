@@ -1,0 +1,13 @@
+{
+  "scope": "directed-decimal finite-n one-step population ridge switch",
+  "n": 500,
+  "event": "S^2>n",
+  "input_beta": "[0.8500000000000000, 0.8500000000000000]",
+  "canonical_ridge": "1/n",
+  "output_beta_bracket": "[0.903,0.904]",
+  "residual_at_lower": "[-0.000031856723859010337877, -0.000031856723859010337876]",
+  "residual_at_upper": "[0.000109264388160300210196, 0.000109264388160300210197]",
+  "forward_population_step": true,
+  "limiting_gaussian_output_beta": "0.893648464863451090403432...",
+  "scope_limit": "does not certify empirical tracking, multi-round critical-window entry, endpoint learning, or bridge survival"
+}
